@@ -1,0 +1,20 @@
+{
+  "name": "green-claim-mcp",
+  "version": "1.0.0",
+  "description": "Remote MCP Connector für Green Claim Compliance Monitor – crawlt Websites und stellt Inhalte für Claude bereit",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0",
+    "zod": "^3.22.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

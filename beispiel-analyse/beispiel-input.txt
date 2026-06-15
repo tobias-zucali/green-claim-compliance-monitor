@@ -1,0 +1,30 @@
+Bitte analysiere die folgenden drei Texte auf Green Claims.
+
+---
+
+## Text 1: Website-Startseite (Risiko: hoch)
+
+Willkommen bei GrünWert GmbH – Österreichs erstes klimaneutrales
+Beratungsunternehmen. Unsere Prozesse sind zu 100% nachhaltig gestaltet.
+Wir arbeiten ausschließlich mit erneuerbarer Energie und kompensieren
+alle unsere CO₂-Emissionen vollständig. Gemeinsam mit unseren Kunden
+gestalten wir eine umweltfreundliche Zukunft.
+
+---
+
+## Text 2: Produktbeschreibung (Risiko: mittel)
+
+Unser neues Büropapier EcoPrint Pro besteht aus 80% Recyclingfasern
+und ist FSC-zertifiziert. Die Verpackung ist recycelbar. Wir haben
+unseren CO₂-Fußabdruck gegenüber dem Vorjahr um 30% reduziert.
+Auf dem Weg zur vollständigen Klimaneutralität bis 2035.
+
+---
+
+## Text 3: Instagram-Post (Risiko: niedrig)
+
+Heute haben wir unser EU Ecolabel-Zertifikat erhalten! 🌿
+Unsere Reinigungsprodukte erfüllen damit die strengen Umweltstandards
+der Europäischen Union. Das Zertifikat bestätigt: weniger schädliche
+Inhaltsstoffe, biologisch abbaubare Formeln nach EN 13432,
+und nachhaltige Verpackung. Mehr auf unserem Blog. #EUEcolabel
