@@ -14,15 +14,18 @@ Ein vorkonfiguriertes Claude.ai Projekt, das Ihre öffentlichen Inhalte – Webs
 ## Stufe 1: Claude.ai Projekt einrichten (15 Min, kein Code)
 
 ### Schritt 1 – Neues Projekt anlegen
+
 1. Öffnen Sie [claude.ai](https://claude.ai) und melden Sie sich an (Pro-Abo erforderlich)
 2. Klicken Sie links auf **„Projekte"** → **„Neues Projekt"**
 3. Name: `Green Claim Compliance Monitor`
 
 ### Schritt 2 – System-Prompt einfügen
+
 1. Im Projekt: **„Projektanweisungen"** → **„Bearbeiten"**
 2. Öffnen Sie die Datei [`claude-projekt/system-prompt.md`](claude-projekt/system-prompt.md)
 3. Gesamten Inhalt kopieren und in das Textfeld einfügen
 4. **Wichtig:** Am Ende Ihr Unternehmensprofil anpassen:
+
    ```
    - Unternehmensname: Ihre GmbH
    - Website: https://ihrefirma.at
@@ -30,9 +33,11 @@ Ein vorkonfiguriertes Claude.ai Projekt, das Ihre öffentlichen Inhalte – Webs
    - LinkedIn: company/ihre-firma
    - Facebook: IhreSeitenname
    ```
+
 5. **„Speichern"** klicken
 
 ### Schritt 3 – Wissensbasis hochladen
+
 1. Im Projekt: **„Wissen"** → **„Dateien hinzufügen"**
 2. Alle 4 Dateien aus dem Ordner `claude-projekt/wissensbasis/` hochladen:
    - `gcd-zusammenfassung.md`
@@ -41,6 +46,7 @@ Ein vorkonfiguriertes Claude.ai Projekt, das Ihre öffentlichen Inhalte – Webs
    - `pruef-checkliste.md`
 
 ### Schritt 4 – Testen
+
 1. Öffnen Sie [`beispiel-analyse/beispiel-input.txt`](beispiel-analyse/beispiel-input.txt)
 2. Kopieren Sie den Inhalt und fügen Sie ihn in das Chat-Fenster ein
 3. Vergleichen Sie das Ergebnis mit [`beispiel-analyse/beispiel-output.md`](beispiel-analyse/beispiel-output.md)
@@ -52,6 +58,7 @@ Das Projekt ist jetzt einsatzbereit.
 ## So nutzen Sie das Projekt
 
 ### Option A: Text direkt einfügen
+
 ```
 Analysiere diesen Text auf Green Claims:
 
@@ -59,7 +66,9 @@ Analysiere diesen Text auf Green Claims:
 ```
 
 ### Option B: Dokument hochladen
+
 Laden Sie eine PDF-, DOCX- oder TXT-Datei hoch und schreiben Sie:
+
 ```
 Analysiere dieses Dokument auf Green Claims.
 ```
@@ -76,12 +85,14 @@ Einstellungen → Deine Facebook-Informationen → Deine Informationen herunterl
 Einstellungen → Datenschutz → Deine Daten herunterladen → „Größeres Datenarchiv"
 
 Dann: Export-ZIP entpacken, relevante JSON-Dateien hochladen und schreiben:
+
 ```
 Das ist mein Instagram-Datenexport. Analysiere alle Posts 
 auf Green Claims.
 ```
 
 ### Option D: Website über Claude-Websuche
+
 ```
 Besuche meine Website https://ihrefirma.at und analysiere 
 die Startseite, die Über-uns-Seite und die Produktseiten 
@@ -97,6 +108,7 @@ Wenn Sie regelmäßig ganze Websites scannen möchten, ohne Texte manuell zu kop
 → Anleitung: [`mcp-connector/DEPLOY.md`](mcp-connector/DEPLOY.md)
 
 **Voraussetzungen:**
+
 - Node.js 20+
 - Ein Hosting-Account (Railway, Render o.ä.)
 - Ca. 30 Minuten Einrichtungszeit
@@ -122,7 +134,9 @@ Dieses Tool hilft Ihnen dabei, Stellen zu identifizieren, die geprüft werden m�
 ## Updates erhalten
 
 Wenn Sie das Projekt als GitHub-Repo erhalten haben:
+
 ```bash
 git pull origin main
 ```
+
 Anschließend geänderte Dateien manuell in Claude.ai aktualisieren (siehe Sync-Tabelle in [`.claude/CLAUDE.md`](.claude/CLAUDE.md)).

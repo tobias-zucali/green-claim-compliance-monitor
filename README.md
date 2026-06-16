@@ -8,7 +8,7 @@ Tool zur Prüfung öffentlicher Inhalte auf Aussagen, die unter die **EU Green C
 
 ## Struktur
 
-```
+``` text
 ├── claude-projekt/          # Claude.ai Template (Stufe 1)
 │   ├── system-prompt.md     # → In Claude.ai Projektanweisungen einfügen
 │   └── wissensbasis/        # → In Claude.ai hochladen (4 Dateien)

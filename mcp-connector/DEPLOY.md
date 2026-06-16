@@ -1,6 +1,7 @@
 # MCP Connector – Deployment-Anleitung
 
 ## Voraussetzungen
+
 - Node.js 20 oder neuer
 - npm
 - HTTPS-Hosting (Railway, Render, Fly.io oder eigener VPS)
@@ -16,9 +17,10 @@ cp .env.example .env      # optional: PORT und API_KEY setzen
 npm start
 ```
 
-Server läuft auf http://localhost:3000/mcp
+Server läuft auf <http://localhost:3000/mcp>
 
 **In Claude Code testen:**
+
 ```bash
 claude mcp add --transport http green-claim http://localhost:3000/mcp
 claude
@@ -39,6 +41,7 @@ railway domain        # öffentliche URL anzeigen
 ```
 
 Umgebungsvariablen in Railway setzen:
+
 - `PORT` → automatisch von Railway gesetzt
 - `MCP_API_KEY` → optional, beliebiger sicherer Zufallsstring
 
@@ -75,6 +78,7 @@ Hinweis: Freie Tier schläft nach 15 Minuten Inaktivität ein (erster Request la
 | `scan_sitemap` | Sitemap.xml einlesen, alle URLs auflisten |
 
 **Beispiel-Prompts nach Einbindung:**
+
 ```
 "Crawle meine Website https://meinefirma.at (max. 20 Seiten) und 
 analysiere alle Seiten auf Green Claims."
